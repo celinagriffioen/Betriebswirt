@@ -12,13 +12,13 @@
 // ============================================================================
 
 window.FIREBASE_CONFIG = {
-    apiKey: "HIER_EINFUEGEN",
-    authDomain: "dein-projekt.firebaseapp.com",
-    projectId: "dein-projekt",
-    storageBucket: "dein-projekt.appspot.com",
-    messagingSenderId: "000000000000",
-    appId: "1:000000000000:web:0000000000000000"
+    apiKey: "AIzaSyCxnqELm9ggtvWplFw6TLkaHiE38lANQBA",
+    authDomain: "betriebswirt-39103.firebaseapp.com",
+    projectId: "betriebswirt-39103",
+    storageBucket: "betriebswirt-39103.firebasestorage.app",
+    messagingSenderId: "220779784880",
+    appId: "1:220779784880:web:0b851c4504b07fbcc0a975"
 };
 
 // Name deines Dashboards – erscheint im Login, in der Seitenleiste und im Browser-Tab
-window.APP_NAME = "Mein Dashboard";
+window.APP_NAME = "Betriebswirt";
